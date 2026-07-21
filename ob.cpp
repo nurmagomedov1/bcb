@@ -4,6 +4,7 @@
 #pragma hdrstop
 //---------------------------------------------------------------------------
 USEFORM("Main.cpp", FormMain);
+USEFORM("UnitRab.cpp", FormRab);
 //---------------------------------------------------------------------------
 WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int)
 {
@@ -12,6 +13,7 @@ WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int)
                  Application->Initialize();
                  Application->Title = "Обязательства по телефонам";
                  Application->CreateForm(__classid(TFormMain), &FormMain);
+                 Application->CreateForm(__classid(TFormRab), &FormRab);
                  Application->Run();
         }
         catch (Exception &exception)

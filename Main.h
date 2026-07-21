@@ -54,6 +54,12 @@ __published:	// IDE-managed Components
         TDBGrid *DBGridModels;
         TDBNavigator *DBNModels;
         TSplitter *Splitter3;
+        TButton *BtnPrint;
+        TAutoIncField *QueryRabDSDesigner3;
+        TWideStringField *QueryRabDSDesigner4;
+        TWideStringField *QueryRabDSDesigner5;
+        TWideStringField *QueryRabDSDesigner6;
+        TWideStringField *QueryRabDSDesigner7;
         void __fastcall QuerySPAfterScroll(TDataSet *DataSet);
         void __fastcall FormCreate(TObject *Sender);
         void __fastcall QueryRabBeforePost(TDataSet *DataSet);
@@ -62,6 +68,8 @@ __published:	// IDE-managed Components
         void __fastcall QueryRabBeforeDelete(TDataSet *DataSet);
         void __fastcall QuerySPBeforeDelete(TDataSet *DataSet);
         void __fastcall DBGridPhonesColEnter(TObject *Sender);
+        void __fastcall BtnPrintClick(TObject *Sender);
+        void __fastcall DBGridRabDblClick(TObject *Sender);
 private:	// User declarations
 public:		// User declarations
         __fastcall TFormMain(TComponent* Owner);

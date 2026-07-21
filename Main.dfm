@@ -1,7 +1,7 @@
 object FormMain: TFormMain
   Left = 192
   Top = 125
-  Width = 1043
+  Width = 1098
   Height = 540
   Caption = #1058#1077#1083#1077#1092#1086#1085#1099
   Color = clBtnFace
@@ -90,6 +90,7 @@ object FormMain: TFormMain
       TitleFont.Height = -11
       TitleFont.Name = 'MS Sans Serif'
       TitleFont.Style = []
+      OnDblClick = DBGridRabDblClick
       Columns = <
         item
           Expanded = False
@@ -203,19 +204,28 @@ object FormMain: TFormMain
         TabOrder = 1
       end
     end
+    object BtnPrint: TButton
+      Left = 0
+      Top = 384
+      Width = 75
+      Height = 25
+      Caption = #1055#1077#1095#1072#1090#1100
+      TabOrder = 2
+      OnClick = BtnPrintClick
+    end
   end
   object ADOConnection1: TADOConnection
     Connected = True
     ConnectionString = 
-      'Provider=Microsoft.Jet.OLEDB.4.0;User ID=Admin;Mode=Share Deny N' +
-      'one;Jet OLEDB:System database="";Jet OLEDB:Registry Path="";Jet ' +
-      'OLEDB:Database Password="";Jet OLEDB:Engine Type=5;Jet OLEDB:Dat' +
-      'abase Locking Mode=1;Jet OLEDB:Global Partial Bulk Ops=2;Jet OLE' +
-      'DB:Global Bulk Transactions=1;Jet OLEDB:New Database Password=""' +
-      ';Jet OLEDB:Create System Database=False;Jet OLEDB:Encrypt Databa' +
-      'se=False;Jet OLEDB:Don'#39't Copy Locale on Compact=False;Jet OLEDB:' +
-      'Compact Without Replica Repair=False;Jet OLEDB:SFP=False;Data So' +
-      'urce=C:\OB\ob.mdb;'
+      'Provider=Microsoft.Jet.OLEDB.4.0;User ID=Admin;Data Source=C:\OB' +
+      '\ob.mdb;Mode=Share Deny None;Persist Security Info=False;Jet OLE' +
+      'DB:System database="";Jet OLEDB:Registry Path="";Jet OLEDB:Datab' +
+      'ase Password="";Jet OLEDB:Engine Type=5;Jet OLEDB:Database Locki' +
+      'ng Mode=1;Jet OLEDB:Global Partial Bulk Ops=2;Jet OLEDB:Global B' +
+      'ulk Transactions=1;Jet OLEDB:New Database Password="";Jet OLEDB:' +
+      'Create System Database=False;Jet OLEDB:Encrypt Database=False;Je' +
+      't OLEDB:Don'#39't Copy Locale on Compact=False;Jet OLEDB:Compact Wit' +
+      'hout Replica Repair=False;Jet OLEDB:SFP=False'
     LoginPrompt = False
     Mode = cmShareDenyNone
     Provider = 'Microsoft.Jet.OLEDB.4.0'
@@ -240,6 +250,7 @@ object FormMain: TFormMain
   end
   object QueryRab: TADOQuery
     Connection = ADOConnection1
+    CursorType = ctStatic
     BeforePost = QueryRabBeforePost
     BeforeDelete = QueryRabBeforeDelete
     AfterScroll = QueryRabAfterScroll
@@ -254,7 +265,7 @@ object FormMain: TFormMain
         Value = Null
       end>
     SQL.Strings = (
-      'select '#1060#1048#1054', '#1057#1055' from '#1056#1072#1073#1086#1090#1085#1080#1082#1080' where '#1057#1055' like :sp order by '#1060#1048#1054)
+      'select * from '#1056#1072#1073#1086#1090#1085#1080#1082#1080' where '#1057#1055' like :sp order by '#1060#1048#1054)
     Left = 376
     Top = 96
     object QueryRabDSDesigner: TWideStringField
@@ -263,6 +274,26 @@ object FormMain: TFormMain
     end
     object QueryRabDSDesigner2: TWideStringField
       FieldName = #1057#1055
+      Size = 255
+    end
+    object QueryRabDSDesigner3: TAutoIncField
+      FieldName = #1050#1086#1076
+      ReadOnly = True
+    end
+    object QueryRabDSDesigner4: TWideStringField
+      FieldName = #1044#1077#1087#1072#1088#1090#1072#1084#1077#1085#1090
+      Size = 255
+    end
+    object QueryRabDSDesigner5: TWideStringField
+      FieldName = #1076#1086#1083#1078#1085#1086#1089#1090#1100
+      Size = 255
+    end
+    object QueryRabDSDesigner6: TWideStringField
+      FieldName = #1089#1083#1091#1078#1077#1073#1085#1099#1081' '#1090#1077#1083#1077#1092#1086#1085
+      Size = 255
+    end
+    object QueryRabDSDesigner7: TWideStringField
+      FieldName = #1084#1077#1089#1090#1086#1087#1086#1083#1086#1078#1077#1085#1080#1077
       Size = 255
     end
   end
