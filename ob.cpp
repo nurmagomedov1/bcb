@@ -5,6 +5,7 @@
 //---------------------------------------------------------------------------
 USEFORM("Main.cpp", FormMain);
 USEFORM("UnitRab.cpp", FormRab);
+USEFORM("UnitDM.cpp", DM); /* TDataModule: File Type */
 //---------------------------------------------------------------------------
 WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int)
 {
@@ -12,6 +13,7 @@ WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int)
         {
                  Application->Initialize();
                  Application->Title = "Обязательства по телефонам";
+                 Application->CreateForm(__classid(TDM), &DM);
                  Application->CreateForm(__classid(TFormMain), &FormMain);
                  Application->CreateForm(__classid(TFormRab), &FormRab);
                  Application->Run();

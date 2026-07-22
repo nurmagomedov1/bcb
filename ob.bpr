@@ -4,12 +4,12 @@
   <MACROS>
     <VERSION value="BCB.06.00"/>
     <PROJECT value="ob.exe"/>
-    <OBJFILES value="ob.obj Main.obj UnitRab.obj"/>
+    <OBJFILES value="ob.obj Main.obj UnitRab.obj UnitDM.obj"/>
     <RESFILES value="ob.res"/>
     <IDLFILES value=""/>
     <IDLGENFILES value=""/>
     <DEFFILE value=""/>
-    <RESDEPEN value="$(RESFILES) Main.dfm UnitRab.dfm"/>
+    <RESDEPEN value="$(RESFILES) Main.dfm UnitRab.dfm UnitDM.dfm"/>
     <LIBFILES value=""/>
     <LIBRARIES value="adortl.lib vcldb.lib dbrtl.lib rtl.lib vcl.lib"/>
     <SPARELIBS value="vcl.lib rtl.lib dbrtl.lib vcldb.lib adortl.lib"/>
@@ -57,6 +57,7 @@
       <FILE FILENAME="ob.cpp" FORMNAME="" UNITNAME="ob" CONTAINERID="CCompiler" DESIGNCLASS="" LOCALCOMMAND=""/>
       <FILE FILENAME="Main.cpp" FORMNAME="FormMain" UNITNAME="Main" CONTAINERID="CCompiler" DESIGNCLASS="" LOCALCOMMAND=""/>
       <FILE FILENAME="UnitRab.cpp" FORMNAME="FormRab" UNITNAME="UnitRab" CONTAINERID="CCompiler" DESIGNCLASS="" LOCALCOMMAND=""/>
+      <FILE FILENAME="UnitDM.cpp" FORMNAME="DM" UNITNAME="UnitDM" CONTAINERID="CCompiler" DESIGNCLASS="TDataModule" LOCALCOMMAND=""/>
   </FILELIST>
   <BUILDTOOLS>
   </BUILDTOOLS>

@@ -5,6 +5,7 @@
 
 #include "UnitRab.h"
 #include "Main.h"
+#include "UnitDM.h"
 //---------------------------------------------------------------------------
 #pragma package(smart_init)
 #pragma resource "*.dfm"
@@ -17,7 +18,7 @@ __fastcall TFormRab::TFormRab(TComponent* Owner)
 //---------------------------------------------------------------------------
 void __fastcall TFormRab::Button1Click(TObject *Sender)
 {
-        FormMain->QueryRab->Post();
+        DM->QueryRab->Post();
         Close();      
 }
 //---------------------------------------------------------------------------

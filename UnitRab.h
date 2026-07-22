@@ -23,8 +23,8 @@ __published:	// IDE-managed Components
         TButton *Button1;
         TDBEdit *DBEditDolj;
         TLabel *Label4;
-        TDBEdit *DBEdit1;
         TLabel *Label5;
+        TDBMemo *DBMemoPlace;
         void __fastcall Button1Click(TObject *Sender);
 private:	// User declarations
 public:		// User declarations
