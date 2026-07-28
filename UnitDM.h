@@ -34,11 +34,13 @@ __published:	// IDE-managed Components
         TIntegerField *QueryCountPhonescc;
         TADOQuery *QueryModels;
         TWideStringField *QueryModelsDSDesigner;
+        TWideStringField *QueryRabDSDesigner8;
         void __fastcall DataModuleCreate(TObject *Sender);
         void __fastcall QuerySPAfterScroll(TDataSet *DataSet);
         void __fastcall QueryRabAfterScroll(TDataSet *DataSet);
         void __fastcall QueryRabBeforeDelete(TDataSet *DataSet);
         void __fastcall QuerySPBeforeDelete(TDataSet *DataSet);
+        void __fastcall QueryModelsAfterPost(TDataSet *DataSet);
 private:	// User declarations
 public:		// User declarations
         __fastcall TDM(TComponent* Owner);

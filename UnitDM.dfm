@@ -98,6 +98,10 @@ object DM: TDM
       FieldName = #1084#1077#1089#1090#1086#1087#1086#1083#1086#1078#1077#1085#1080#1077
       Size = 255
     end
+    object QueryRabDSDesigner8: TWideStringField
+      FieldName = #1086#1073#1103#1079#1072#1090#1077#1083#1100#1089#1090#1074#1086
+      Size = 255
+    end
   end
   object QueryPhones: TADOQuery
     Connection = ADOConnection1
@@ -180,6 +184,7 @@ object DM: TDM
   end
   object QueryModels: TADOQuery
     Connection = ADOConnection1
+    AfterPost = QueryModelsAfterPost
     Parameters = <>
     SQL.Strings = (
       'select '#1052#1086#1076#1077#1083#1100' from '#1052#1086#1076#1077#1083#1080' order by '#1052#1086#1076#1077#1083#1100)

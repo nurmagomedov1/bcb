@@ -25,7 +25,9 @@ __published:	// IDE-managed Components
         TLabel *Label4;
         TLabel *Label5;
         TDBMemo *DBMemoPlace;
+        TButton *Button2;
         void __fastcall Button1Click(TObject *Sender);
+        void __fastcall Button2Click(TObject *Sender);
 private:	// User declarations
 public:		// User declarations
         __fastcall TFormRab(TComponent* Owner);

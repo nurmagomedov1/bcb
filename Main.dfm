@@ -1,7 +1,7 @@
 object FormMain: TFormMain
-  Left = 253
-  Top = 273
-  Width = 1213
+  Left = 86
+  Top = 175
+  Width = 1401
   Height = 650
   Caption = #1058#1077#1083#1077#1092#1086#1085#1099
   Color = clBtnFace
@@ -11,6 +11,9 @@ object FormMain: TFormMain
   Font.Name = 'MS Sans Serif'
   Font.Style = []
   OldCreateOrder = False
+  Position = poDesktopCenter
+  WindowState = wsMaximized
+  OnCreate = FormCreate
   PixelsPerInch = 96
   TextHeight = 13
   object Splitter1: TSplitter
@@ -84,9 +87,9 @@ object FormMain: TFormMain
     end
     object DBGridRab: TDBGrid
       Left = 1
-      Top = 26
+      Top = 65
       Width = 398
-      Height = 584
+      Height = 545
       Align = alClient
       DataSource = DSRab
       Font.Charset = DEFAULT_CHARSET
@@ -109,18 +112,44 @@ object FormMain: TFormMain
           Visible = True
         end>
     end
+    object Panel2: TPanel
+      Left = 1
+      Top = 26
+      Width = 398
+      Height = 39
+      Align = alTop
+      TabOrder = 2
+      object BtnPrint: TButton
+        Left = 8
+        Top = 6
+        Width = 75
+        Height = 25
+        Caption = #1055#1077#1095#1072#1090#1100
+        TabOrder = 0
+        OnClick = BtnPrintClick
+      end
+      object Button1: TButton
+        Left = 96
+        Top = 8
+        Width = 89
+        Height = 25
+        Caption = #1055#1077#1095#1072#1090#1072#1090#1100' '#1074#1089#1077
+        TabOrder = 1
+        OnClick = Button1Click
+      end
+    end
   end
   object Panel1: TPanel
     Left = 637
     Top = 0
-    Width = 436
+    Width = 716
     Height = 611
     Align = alLeft
     TabOrder = 2
     object Splitter3: TSplitter
       Left = 1
-      Top = 201
-      Width = 434
+      Top = 265
+      Width = 714
       Height = 24
       Cursor = crVSplit
       Align = alTop
@@ -128,14 +157,14 @@ object FormMain: TFormMain
     object PanelPhones: TPanel
       Left = 1
       Top = 1
-      Width = 434
-      Height = 200
+      Width = 714
+      Height = 264
       Align = alTop
       TabOrder = 0
       object DBNPhones: TDBNavigator
         Left = 1
         Top = 1
-        Width = 432
+        Width = 712
         Height = 25
         DataSource = DSPhones
         Align = alTop
@@ -144,8 +173,8 @@ object FormMain: TFormMain
       object DBGridPhones: TDBGrid
         Left = 1
         Top = 26
-        Width = 432
-        Height = 173
+        Width = 712
+        Height = 237
         Align = alClient
         DataSource = DSPhones
         Font.Charset = DEFAULT_CHARSET
@@ -160,40 +189,41 @@ object FormMain: TFormMain
         TitleFont.Height = -11
         TitleFont.Name = 'MS Sans Serif'
         TitleFont.Style = []
+        OnColEnter = DBGridPhonesColEnter
         Columns = <
           item
             Expanded = False
             FieldName = #1052#1086#1076#1077#1083#1100
-            Width = 132
+            Width = 351
             Visible = True
           end
           item
             Expanded = False
             FieldName = #1048#1085#1074#1077#1085#1090#1072#1088#1085#1099#1081
-            Width = 119
+            Width = 145
             Visible = True
           end
           item
             Expanded = False
             FieldName = #1057#1077#1088#1080#1081#1085#1099#1081
-            Width = 100
+            Width = 143
             Visible = True
           end>
       end
     end
     object PanelModel: TPanel
       Left = 1
-      Top = 225
-      Width = 434
-      Height = 152
-      Align = alTop
+      Top = 289
+      Width = 714
+      Height = 321
+      Align = alClient
       Caption = 'PanelModel'
       TabOrder = 1
       object DBGridModels: TDBGrid
         Left = 1
         Top = 26
-        Width = 432
-        Height = 125
+        Width = 712
+        Height = 294
         Align = alClient
         DataSource = DSModels
         Font.Charset = DEFAULT_CHARSET
@@ -212,27 +242,19 @@ object FormMain: TFormMain
           item
             Expanded = False
             FieldName = #1052#1086#1076#1077#1083#1100
-            Width = 200
+            Width = 356
             Visible = True
           end>
       end
       object DBNModels: TDBNavigator
         Left = 1
         Top = 1
-        Width = 432
+        Width = 712
         Height = 25
         DataSource = DSModels
         Align = alTop
         TabOrder = 1
       end
-    end
-    object BtnPrint: TButton
-      Left = 0
-      Top = 384
-      Width = 75
-      Height = 25
-      Caption = #1055#1077#1095#1072#1090#1100
-      TabOrder = 2
     end
   end
   object DSSP: TDataSource

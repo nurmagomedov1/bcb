@@ -13,6 +13,8 @@
 #include <DBGrids.hpp>
 #include <ExtCtrls.hpp>
 #include <Grids.hpp>
+#include <ComCtrls.hpp>
+#include <ToolWin.hpp>
 //---------------------------------------------------------------------------
 class TFormMain : public TForm
 {
@@ -37,12 +39,17 @@ __published:	// IDE-managed Components
         TPanel *PanelModel;
         TDBGrid *DBGridModels;
         TDBNavigator *DBNModels;
+        TPanel *Panel2;
         TButton *BtnPrint;
+        TButton *Button1;
         void __fastcall QueryRabBeforePost(TDataSet *DataSet);
         void __fastcall QueryPhonesBeforePost(TDataSet *DataSet);
         void __fastcall DBGridPhonesColEnter(TObject *Sender);
         void __fastcall BtnPrintClick(TObject *Sender);
         void __fastcall DBGridRabDblClick(TObject *Sender);
+        AnsiString __fastcall FormatFIO(const AnsiString &fio);
+        void __fastcall Button1Click(TObject *Sender);
+        void __fastcall FormCreate(TObject *Sender);
 private:	// User declarations
 public:		// User declarations
         __fastcall TFormMain(TComponent* Owner);

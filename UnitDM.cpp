@@ -4,6 +4,7 @@
 #pragma hdrstop
 
 #include "UnitDM.h"
+#include "Main.h"
 //---------------------------------------------------------------------------
 #pragma package(smart_init)
 #pragma resource "*.dfm"
@@ -83,6 +84,12 @@ void __fastcall TDM::QuerySPBeforeDelete(TDataSet *DataSet)
                 Abort();
         }
         
+}
+//---------------------------------------------------------------------------
+
+void __fastcall TDM::QueryModelsAfterPost(TDataSet *DataSet)
+{
+  FormMain->DBGridPhonesColEnter(this);
 }
 //---------------------------------------------------------------------------
 

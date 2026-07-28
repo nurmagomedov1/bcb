@@ -23,3 +23,9 @@ void __fastcall TFormRab::Button1Click(TObject *Sender)
 }
 //---------------------------------------------------------------------------
 
+void __fastcall TFormRab::Button2Click(TObject *Sender)
+{
+        Close();        
+}
+//---------------------------------------------------------------------------
+
